@@ -1,0 +1,14 @@
+schema:
+  kind: Package
+  version: 1.0
+name: core
+version: 1.0.0
+package:
+  skills:
+    directory: ./skills/
+  agents:
+    directory: ./agents/
+  rules:
+    directory: ./rules/
+  mcps:
+    directory: ./mcps/
