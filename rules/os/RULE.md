@@ -1,8 +1,14 @@
 # vAIbe-OS structure
 
-vAIbe-OS is a file-based workspace for AI agents. A workspace is an **instance**. Its root `vaibe.yaml` declares the instance name and the packages it depends on.
+vAIbe-OS is a file-based workspace for AI agents. Each workspace is an **instance**. Its root `vaibe.yaml` declares its name, package dependencies, and enabled harnesses such as Cursor and Kilo.
 
 - `.vaibe/instance/` holds resources specific to this instance, such as rules, skills, agents, MCP definitions, and commands.
 - `.vaibe/packages/<name>/` holds installed copies of shared packages. Each package declares its resource directories in its own `vaibe.yaml`. The `core` package provides shared rules and other resources for working in vAIbe-OS.
 
-When updating an instance-specific resource, edit its canonical files under `.vaibe/instance/`. When updating a shared resource, edit it in the source package. Run `vaibe package install` from the instance to restore missing dependencies declared in `vaibe.yaml`.
+Edit instance-specific resources under `.vaibe/instance/` and shared resources in their source package. A local resource overrides a packaged resource with the same kind and name.
+
+Run `vaibe package install` to install missing packages and refresh dependencies that track a Git branch. Then run `vaibe harness install` to regenerate the native files for enabled harnesses.
+
+Rules appear in the shared `AGENTS.md` by default. A harness can set `options.use_rules: true` to generate files in its native rules directory and `options.use_full: true` to embed the rendered rule text. The default rule output contains a short description and a reference to the rendered rule under `.vaibe/var/harnesses/`.
+
+Keep the instance manifest, canonical local resources, and `.gitignore` in version control. The package cache and generated harness files are ignored.
