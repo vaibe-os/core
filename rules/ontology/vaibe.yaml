@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: ontology
+summary: Defines the five laws of vAIbe-OS and how the human, agent, LLM, and workspace fit together.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 0

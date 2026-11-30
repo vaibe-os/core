@@ -2,6 +2,8 @@
 
 vAIbe-OS is a file-based workspace for AI agents. Each workspace is an **instance**. Its root `vaibe.yaml` declares its name, package dependencies, and enabled harnesses such as Cursor and Kilo.
 
+Read `ontology` for the system's purpose, `manifesto` for agent behavior, and `guards` for the invariants that protect the workspace.
+
 Before asking the user for input, follow the mandatory `interactive-patterns` rule and use the current harness's native question tool.
 
 - `.vaibe/instance/` holds resources specific to this instance, such as rules, skills, agents, MCP definitions, and commands.
