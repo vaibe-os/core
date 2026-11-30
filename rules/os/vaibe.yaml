@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: os
+summary: Explains how vAIbe-OS instances and packages are organized and where to find or edit canonical AI resources.
+version: 1.0.0
+rule:
+  main: RULE.md
