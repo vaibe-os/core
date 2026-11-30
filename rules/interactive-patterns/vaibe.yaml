@@ -1,0 +1,8 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: interactive-patterns
+summary: 'Mandatory across all skills: call the current harness native question tool whenever user input is needed. Read this rule before asking.'
+version: 1.0.0
+rule:
+  main: RULE.md
