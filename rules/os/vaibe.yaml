@@ -6,3 +6,4 @@ summary: Explains how to locate and edit canonical vAIbe-OS resources, refresh p
 version: 1.0.1
 rule:
   main: RULE.md
+  order: 4

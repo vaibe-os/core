@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: system-nature
+summary: Describes vAIbe-OS as externalized thinking at work shaped by feedback and directed evolution.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 0

@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: ontological-laws
+summary: Defines the five ontological laws of vAIbe-OS and their architectural implications.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 1

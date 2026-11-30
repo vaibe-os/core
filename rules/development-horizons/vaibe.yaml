@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: development-horizons
+summary: Describes the four development horizons implied by the ontological laws of vAIbe-OS.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 2

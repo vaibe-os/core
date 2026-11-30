@@ -6,3 +6,4 @@ summary: 'Mandatory across all skills: call the current harness native question 
 version: 1.0.0
 rule:
   main: RULE.md
+  order: 3
