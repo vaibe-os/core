@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: harness-drift
+summary: Checks that native harness files and managed Kilo settings match the canon.
+version: 1.0.0
+guard:
+  check: harness-drift
+  severity: error
+  options:
+    scope: workspace

@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: skill-frontmatter
+summary: Checks that canonical skills have an entry file and valid discovery metadata.
+version: 1.0.0
+guard:
+  check: skill-frontmatter
+  severity: error
+  options:
+    scope: workspace

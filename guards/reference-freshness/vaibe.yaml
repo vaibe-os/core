@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: reference-freshness
+summary: Flags external references that need a dated review.
+version: 1.0.0
+guard:
+  check: reference-freshness
+  severity: warning
+  options:
+    scope: workspace

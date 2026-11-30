@@ -1,0 +1,12 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: rule-entrypoints
+summary: Checks that canonical rules resolve to regular entry files.
+version: 1.0.0
+guard:
+  check: resource-entrypoint
+  severity: error
+  options:
+    kind: Rule
+    scope: workspace

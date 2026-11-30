@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: internal-links
+summary: Checks local Markdown links in active canonical resources.
+version: 1.0.0
+guard:
+  check: internal-links
+  severity: error
+  options:
+    scope: workspace

@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: knowledge-deletions
+summary: Flags tracked knowledge removed since HEAD for manual review.
+version: 1.0.0
+guard:
+  check: knowledge-deletions
+  severity: warning
+  options:
+    scope: workspace

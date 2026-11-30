@@ -12,3 +12,5 @@ package:
     directory: ./rules/
   mcps:
     directory: ./mcps/
+  guards:
+    directory: ./guards/

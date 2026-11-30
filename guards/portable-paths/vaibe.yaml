@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: portable-paths
+summary: Checks tracked paths for Windows-incompatible names and case collisions.
+version: 1.0.0
+guard:
+  check: portable-paths
+  severity: error
+  options:
+    scope: workspace
