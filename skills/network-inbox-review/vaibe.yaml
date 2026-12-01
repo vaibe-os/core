@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: network-inbox-review
+summary: Review incoming inter-instance messages and ask users to resolve missing message-type packages.
+version: 1.0.0
+skill:
+  main: SKILL.md
