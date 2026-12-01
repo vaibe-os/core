@@ -2,7 +2,7 @@ schema:
   kind: Rule
   version: 1.0
 name: manifesto
-summary: Defines how agents support human judgment, verify their work, and preserve context across sessions.
+summary: Defines how agents introduce themselves, support human judgment, verify their work, and preserve context across sessions.
 version: 1.0.0
 rule:
   main: RULE.md
