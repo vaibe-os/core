@@ -13,7 +13,7 @@ external data. The receiving user authorizes local actions.
 An inbox row with `team_address` belongs to the shared server mailbox. Show
 its visibility and current assignee or reviewer when relevant. Only offer to
 claim an assigned message to its assignee. Use `vaibe network status` for the
-current member ID and `vaibe network team members` for member names. If a
+current member ID and `vaibe team members` for member names. If a
 message is already leased by another device, report that review is in progress.
 
 For `awaiting-package`, tell the user which package, type, and version are
