@@ -9,6 +9,11 @@ Run `vaibe network peers` and `vaibe message types`. Match the user's words to
 the paired instance's name and summary and suggest an installed message type
 that can carry the request.
 
+Suggest `core/agent.prompt` for a general request that needs an answer. Offer
+package-specific types when they fit the user's intent, such as a proposal
+for a tracked task. Send replies to existing messages through
+`network-inbox` so they stay linked to their requests.
+
 Use the active harness's native question tool to confirm the recipient and
 ask which message type to send, even when both seem clear from the request.
 Preselect the likely options when the tool supports it. If no peer matches,

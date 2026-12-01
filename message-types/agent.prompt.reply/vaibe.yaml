@@ -1,0 +1,8 @@
+schema:
+  kind: MessageType
+  version: 1.0
+name: agent.prompt.reply
+summary: Returns the receiving instance's answer to an agent prompt.
+message_type:
+  version: 1
+  payload_schema: payload.schema.json

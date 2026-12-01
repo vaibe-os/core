@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "prompt": {
+      "type": "string",
+      "description": "The exact request the sending user approved.",
+      "minLength": 1,
+      "maxLength": 20000
+    }
+  },
+  "required": [
+    "prompt"
+  ],
+  "additionalProperties": false
+}
