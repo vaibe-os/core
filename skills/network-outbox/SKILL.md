@@ -20,14 +20,25 @@ Preselect the likely options when the tool supports it. If no peer matches,
 ask the user to identify a paired instance. If no suitable type is installed,
 explain that and await a decision about installing a package.
 
+When the destination has a published `members` list, confirm whether the
+message goes to the general inbox, is visible to the team with an assigned
+reviewer, or is private to one member. Use the user's intent to suggest the
+choice and confirm the exact member when needed. If the intended member
+is missing from the list, ask how to proceed before changing the audience.
+
 Read the selected type's `payload_schema` from `vaibe message types`.
 Use the user's request to fill the payload. Ask for missing information
-required by that schema and reuse answers already given. Show the recipient,
+required by that schema and reuse answers already given. Show the recipient, audience,
 type, and exact information to be sent. Ask the user to confirm sending
 when the payload has changed since the previous confirmation or has yet
 to be confirmed.
 
 On approval, pass the payload as JSON data on stdin to
 `vaibe message send --package <package> --type <type> --version <version> --file - <peer-id>`.
-Report the message ID and queued status. Use `vaibe message outbox` to report
+For member-specific delivery, add `--visibility assigned` or
+`--visibility private` with `--member <id>`. Send to the general inbox when
+the user approves that audience. A joined team clone sends through the
+shared outbox under the team's identity. Keep the operation ID stable when
+retrying an uncertain team send with `--operation-id <uuid>`.
+Report the message ID and status returned by the command. Use `vaibe message outbox` to report
 delivery when the user asks, and `vaibe message inbox` to look for a reply.
