@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: network-routing
+summary: For natural-language requests to send or forward work to another instance, use network-outbox. For requests to read or handle incoming messages, use network-inbox.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 5

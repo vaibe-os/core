@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: network-outbox
+summary: Send a request, task, update, or other message to another vAIbe-OS instance from a natural-language prompt.
+version: 1.0.0
+skill:
+  main: SKILL.md
