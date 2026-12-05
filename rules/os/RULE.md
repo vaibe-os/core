@@ -11,6 +11,8 @@ Before asking the user for input, follow the mandatory `interactive-patterns` ru
 
 Edit instance-specific resources under `.vaibe/instance/` and shared resources in their source package. A local resource overrides a packaged resource with the same kind and name.
 
+Use the `core-evolve` skill to apply an instance improvement in place or prepare a pull request for the package that owns a shared improvement.
+
 Run `vaibe package install` to install missing packages and refresh dependencies that track a Git branch. Then run `vaibe harness install` to regenerate the native files for enabled harnesses.
 
 Rules appear in the shared `AGENTS.md` by default. A harness can set `options.use_rules: true` to generate files in its native rules directory and `options.use_full: true` to embed the rendered rule text. The default rule output contains a short description and a reference to the rendered rule under `.vaibe/var/harnesses/`.

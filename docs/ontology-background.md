@@ -1,6 +1,7 @@
 # Ontology background
 
 This document preserves the reasoning and examples behind the compact ontology rule.
+The historical `/evolve` workflow described here is available as the `core-evolve` skill in current instances.
 
 ## The nature of the system
 
