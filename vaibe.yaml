@@ -2,7 +2,7 @@ schema:
   kind: Package
   version: 1.0
 name: core
-version: 1.0.0
+version: 0.10.0
 package:
   skills:
     directory: ./skills/
