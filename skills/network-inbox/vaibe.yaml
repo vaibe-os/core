@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: network-inbox
+summary: Review incoming inter-instance messages and confirm package installation or handling with the receiving user.
+version: 1.0.0
+skill:
+  main: SKILL.md

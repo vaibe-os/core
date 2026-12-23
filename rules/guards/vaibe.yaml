@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: guards
+summary: Defines how vAIbe OS uses read-only checks and human review to protect workspace invariants.
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 2

@@ -1,0 +1,48 @@
+$schema: http://json-schema.org/draft-07/schema#
+title: Agent
+type: object
+properties:
+  schema:
+    type: object
+    properties:
+      kind:
+        const: Agent
+        description: Manifest kind.
+      version:
+        $ref: '#/definitions/schemaVersion'
+    required:
+    - kind
+    - version
+    additionalProperties: false
+  name:
+    type: string
+    description: Canonical resource name.
+    minLength: 1
+    pattern: ^[A-Za-z0-9][A-Za-z0-9_-]*$
+  summary:
+    type: string
+    description: Short description that helps agents decide when to use the resource.
+    minLength: 1
+  version:
+    $ref: '#/definitions/releaseVersion'
+  agent:
+    type: object
+    properties:
+      main:
+        type: string
+        description: Entry file relative to the resource directory.
+        minLength: 1
+        default: AGENT.md
+required:
+- schema
+- name
+definitions:
+  releaseVersion:
+    type: string
+    description: Version of the package or resource.
+    minLength: 1
+    pattern: ^[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$
+  schemaVersion:
+    type: number
+    const: 1.0
+    description: vAIbe OS manifest schema version.

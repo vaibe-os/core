@@ -1,0 +1,76 @@
+$schema: http://json-schema.org/draft-07/schema#
+title: Package
+type: object
+properties:
+  schema:
+    type: object
+    properties:
+      kind:
+        const: Package
+        description: Manifest kind.
+      version:
+        $ref: '#/definitions/schemaVersion'
+    required:
+    - kind
+    - version
+    additionalProperties: false
+  name:
+    type: string
+    description: Package name. Used as its installation directory name.
+    minLength: 1
+    pattern: ^[A-Za-z0-9][A-Za-z0-9._-]*$
+  version:
+    $ref: '#/definitions/releaseVersion'
+  package:
+    description: Resource directories in this package.
+    type: object
+    properties:
+      rules:
+        $ref: '#/definitions/directory'
+      skills:
+        $ref: '#/definitions/directory'
+      agents:
+        $ref: '#/definitions/directory'
+      mcps:
+        $ref: '#/definitions/directory'
+      commands:
+        $ref: '#/definitions/directory'
+      guards:
+        $ref: '#/definitions/directory'
+      message_types:
+        $ref: '#/definitions/directory'
+      schemas:
+        $ref: '#/definitions/directory'
+      scripts:
+        $ref: '#/definitions/directory'
+  protocol:
+    const: 1
+  protected_rules:
+    type: array
+    items:
+      type: string
+    uniqueItems: true
+  run_name: false
+required:
+- schema
+- name
+- version
+definitions:
+  directory:
+    type: object
+    properties:
+      directory:
+        type: string
+        description: Directory relative to the package root.
+        minLength: 1
+    required:
+    - directory
+  releaseVersion:
+    type: string
+    description: Version of the package or resource.
+    minLength: 1
+    pattern: ^[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$
+  schemaVersion:
+    type: number
+    const: 1.0
+    description: vAIbe OS manifest schema version.

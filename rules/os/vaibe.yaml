@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: os
+summary: Group independent reads, reuse fresh results and preserve approval boundaries. Locate canonical resources, install packages and regenerate harness files.
+version: 1.0.1
+rule:
+  main: RULE.md
+  order: 4

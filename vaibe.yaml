@@ -1,0 +1,24 @@
+schema:
+  kind: Package
+  version: 1.0
+name: core
+version: 0.1.0
+protocol: 1
+protected_rules: [ontology, manifesto, guards, interactive-patterns]
+package:
+  scripts:
+    directory: ./scripts/
+  schemas:
+    directory: ./schemas/
+  skills:
+    directory: ./skills/
+  agents:
+    directory: ./agents/
+  rules:
+    directory: ./rules/
+  mcps:
+    directory: ./mcps/
+  guards:
+    directory: ./guards/
+  message_types:
+    directory: ./message-types/

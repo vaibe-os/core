@@ -1,0 +1,130 @@
+$schema: http://json-schema.org/draft-07/schema#
+title: Instance
+type: object
+properties:
+  schema:
+    type: object
+    properties:
+      kind:
+        const: Instance
+        description: Manifest kind.
+      version:
+        $ref: '#/definitions/schemaVersion'
+    required:
+    - kind
+    - version
+    additionalProperties: false
+  name:
+    type: string
+    description: Instance name. It can differ from the directory name.
+    minLength: 1
+  summary:
+    type: string
+    description: Short description of the instance.
+  repository:
+    type: string
+    description: Repository URL for the workspace.
+  network:
+    $ref: '#/definitions/network'
+  dependencies:
+    type: array
+    description: Package sources. Local paths are relative to the instance root. Git
+      sources can include @tag or @branch.
+    items:
+      type: string
+      description: Local path or Git source, optionally followed by @revision.
+      minLength: 1
+  harnesses:
+    description: AI harnesses configured for this instance.
+    type: object
+    properties:
+      claude:
+        $ref: '#/definitions/harness'
+      codex:
+        $ref: '#/definitions/harness'
+      cursor:
+        $ref: '#/definitions/harness'
+      kilo:
+        $ref: '#/definitions/harness'
+      kimi:
+        $ref: '#/definitions/harness'
+      kodik:
+        $ref: '#/definitions/harness'
+      opencode:
+        $ref: '#/definitions/harness'
+      qwen:
+        $ref: '#/definitions/harness'
+    additionalProperties: false
+  core:
+    type: string
+    minLength: 1
+required:
+- schema
+- name
+definitions:
+  harness:
+    type: object
+    properties:
+      enabled:
+        type: boolean
+        description: Enable this harness for vaibe harness install.
+        default: false
+      options:
+        type: object
+        properties:
+          use_rules:
+            type: boolean
+            description: Generate native rule files instead of adding rules to the
+              shared AGENTS.md.
+            default: false
+          use_full:
+            type: boolean
+            description: Embed the full rule text instead of generating a summary
+              and canonical reference.
+            default: false
+        additionalProperties: false
+    required:
+    - enabled
+    additionalProperties: false
+  network:
+    type: object
+    properties:
+      id:
+        $ref: '#/definitions/networkID'
+      relay:
+        type: object
+        description: Relay associated with this instance. Trust and connection settings
+          are local.
+        properties:
+          id:
+            $ref: '#/definitions/networkID'
+          name:
+            type: string
+            description: Relay display name.
+            minLength: 1
+        required:
+        - id
+        additionalProperties: false
+      peers:
+        type: object
+        description: Explicit peer declarations keyed by instance ID.
+        propertyNames:
+          $ref: '#/definitions/networkID'
+        additionalProperties:
+          type: object
+          properties:
+            name:
+              type: string
+              description: Display name of the paired instance.
+              minLength: 1
+          additionalProperties: false
+    required:
+    - id
+    additionalProperties: false
+  schemaVersion:
+    type: number
+    const: 1.0
+    description: vAIbe OS manifest schema version.
+  networkID:
+    type: string
+    pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$

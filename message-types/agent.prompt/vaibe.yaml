@@ -1,0 +1,8 @@
+schema:
+  kind: MessageType
+  version: 1.0
+name: agent.prompt
+summary: Requests work from the receiving instance and asks for an answer.
+message_type:
+  version: 1
+  payload_schema: payload.schema.json

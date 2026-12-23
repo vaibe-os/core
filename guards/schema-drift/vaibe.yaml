@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: schema-drift
+summary: Compare the installed editor schema with the active registry.
+version: 1.0.0
+guard:
+  check: schema-drift
+  severity: error
+  options:
+    scope: workspace

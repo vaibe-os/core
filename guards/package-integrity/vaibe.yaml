@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: package-integrity
+summary: Check package provenance, manifests and nested Git repositories.
+version: 1.0.0
+guard:
+  check: package-integrity
+  severity: error
+  options:
+    scope: workspace

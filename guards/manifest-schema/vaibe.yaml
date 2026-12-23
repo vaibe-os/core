@@ -1,0 +1,11 @@
+schema:
+  kind: Guard
+  version: 1.0
+name: manifest-schema
+summary: Validates installed and workspace manifests against registered schemas.
+version: 1.0.0
+guard:
+  check: manifest-schema
+  severity: error
+  options:
+    scope: workspace
