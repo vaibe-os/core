@@ -2,7 +2,7 @@ schema:
   kind: Skill
   version: 1.0
 name: core-mailbox
-summary: Preview assigned task proposals or publish draft GitLab merge requests on an authorized team server.
-version: 0.2.0
+summary: Review a received task document, find the existing task or branch, and publish an authorized draft on the team server.
+version: 0.3.0
 skill:
   main: SKILL.md

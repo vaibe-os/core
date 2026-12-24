@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: core-setup
+summary: Help someone start, resume or design a personal or team instance, plan access, prepare repositories and introduce the first project.
+version: 1.0.0
+skill:
+  main: SKILL.md

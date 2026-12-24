@@ -6,8 +6,6 @@ version: 0.1.0
 protocol: 1
 protected_rules: [ontology, manifesto, guards, interactive-patterns]
 package:
-  scripts:
-    directory: ./scripts/
   schemas:
     directory: ./schemas/
   skills:

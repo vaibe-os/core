@@ -25,6 +25,8 @@ Reuse results from the current step until an edit, another actor, a wait or a re
 
 Keep separate calls when the next action depends on interpreting a result, needs different permissions or crosses an instance boundary. Never group actions to bypass approval. For a fixed, authorized sequence such as package installation and validation, stop at the first error and report the failed step.
 
+For a new instance, a request to design a team or a stalled onboarding, use `core-setup`. Check the current root and installed packages first.
+
 ## Install a package
 
 From the instance root check `vaibe --version` and `vaibe.yaml`. For an existing dependency keep its declared source and revision. Run `vaibe package install` to restore missing dependencies and refresh tracked branches. To add project management use `vaibe package install project-management`. Other built-in names are `gitlab` and `youtrack`. Use the built-in catalog without web search. Ask for the source of an unknown package.

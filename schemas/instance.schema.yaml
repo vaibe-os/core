@@ -24,8 +24,6 @@ properties:
   repository:
     type: string
     description: Repository URL for the workspace.
-  network:
-    $ref: '#/definitions/network'
   dependencies:
     type: array
     description: Package sources. Local paths are relative to the instance root. Git
@@ -86,45 +84,7 @@ definitions:
     required:
     - enabled
     additionalProperties: false
-  network:
-    type: object
-    properties:
-      id:
-        $ref: '#/definitions/networkID'
-      relay:
-        type: object
-        description: Relay associated with this instance. Trust and connection settings
-          are local.
-        properties:
-          id:
-            $ref: '#/definitions/networkID'
-          name:
-            type: string
-            description: Relay display name.
-            minLength: 1
-        required:
-        - id
-        additionalProperties: false
-      peers:
-        type: object
-        description: Explicit peer declarations keyed by instance ID.
-        propertyNames:
-          $ref: '#/definitions/networkID'
-        additionalProperties:
-          type: object
-          properties:
-            name:
-              type: string
-              description: Display name of the paired instance.
-              minLength: 1
-          additionalProperties: false
-    required:
-    - id
-    additionalProperties: false
   schemaVersion:
     type: number
     const: 1.0
     description: vAIbe OS manifest schema version.
-  networkID:
-    type: string
-    pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$

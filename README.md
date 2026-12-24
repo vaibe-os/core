@@ -23,6 +23,8 @@ Add [project management](https://github.com/vaibe-os/project-management) to trac
 
 Every new instance includes [mentorship](rules/mentorship/RULE.md), [interaction techniques](rules/user-methods/RULE.md), [dialogue examples](rules/dialogue-patterns/RULE.md) and [style guidance](rules/style-adaptation/RULE.md). Try giving the agent a broad subject, then a precise instruction. It should help narrow the first and act on the second.
 
+For the team workflow use matching development revisions of CLI, server and packages. Start with `core-setup` to plan access or prepare local repositories. The tagged release predates these commands.
+
 ## Reference
 
 - [Integrity checks](docs/guards.md)

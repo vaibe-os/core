@@ -2,7 +2,7 @@ schema:
   kind: Skill
   version: 1.0
 name: network-outbox
-summary: Send a request, task, update, or other message to another vAIbe-OS instance from a natural-language prompt.
-version: 1.0.0
+summary: Deliver an approved full document or message to an explicitly authorized destination on the team server.
+version: 1.1.0
 skill:
   main: SKILL.md
