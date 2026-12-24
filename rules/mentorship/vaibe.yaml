@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: mentorship
+summary: "A topic leaves the goal open. Help the person choose an outcome and a way to start before creating files. A precise request needs no discovery interview."
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 5

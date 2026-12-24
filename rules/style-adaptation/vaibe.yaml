@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: style-adaptation
+summary: "Reply in the user's language. Match detail to their task and familiarity. Lead with the useful artifact or next decision and keep internal files out of routine replies."
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 8

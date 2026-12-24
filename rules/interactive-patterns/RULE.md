@@ -34,6 +34,14 @@ In Kimi Code, call `AskUserQuestion`.
 3. If the user needs a plan or proposal to make a decision, show it in chat first. Use the tool for the decision itself. When a delegated agent needs user input, have the primary session ask.
 4. Wait for the answer before proceeding with dependent work. A suggested option, a dismissed form, and a timeout are each distinct from an answer. Continue independent work when useful.
 
+## Preserve the person's decision
+
+An open goal often needs examples. Put meaningful, selectable outcomes in the form along with help choosing and a way to give another answer. Explain the cost, visibility or effort that distinguishes them. Use free text alone for facts only the person can supply. Avoid duplicating the form in chat.
+
+For an asynchronous question, a receipt means the form opened. Keep the turn active with interruptible waits of at most a minute each where supported. Check for input between waits. Two minutes or longer still means pending. If the form disappears or cannot be answered, immediately restore only unresolved questions in chat with the same choices and free input. Never close a live form yourself, submit a default, or promise to recover unsent text.
+
+Retain confirmed answers and the next unresolved point in the authorized working record. Before permission to create files, use the conversation only. On a partial reply, use the answers received. On return, check for changes and continue at the first unanswered point. A cancellation stops that operation. Do not persist secrets, infer consent from silence or treat a request for clarification as rejection.
+
 ## Fallback
 
 Use a concise chat question only if the active session exposes no equivalent tool, a tool call fails and no equivalent works, or the tool cannot collect the required open-ended answer. For mixed input, ask whatever the tool can collect through it first. Offer a numbered list for choices in chat. Keep required decisions pending until the user actually replies.

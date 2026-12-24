@@ -13,6 +13,10 @@ Edit instance-specific resources under `.vaibe/instance/` and shared resources i
 
 Use the `core-evolve` skill to apply an instance improvement in place or prepare a pull request for the package that owns a shared improvement.
 
+## Finding context
+
+Use the narrowest relevant inventory. If a search is empty or unexpectedly short, check the root, permissions, filters, spelling, ignored paths and directory listing before claiming absence. Preserve exclusions for archived, private and superseded material. Distinguish inaccessible from absent. A matching name is a lead, not proof of identity.
+
 ## Tool calls
 
 Before calling a tool, identify which results you need for the next decision. Group independent reads into one bounded call where supported. For example, read related rules together and collect branch, status and diff summary in one pass. Prefer native batch operations or parallel read-only calls when available. Limit output to relevant sections and keep each result and failure identifiable.

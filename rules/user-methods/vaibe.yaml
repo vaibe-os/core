@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: user-methods
+summary: "Use the person's words and explicit preferences. Offer a manageable choice when they are stuck, explain a contradiction with evidence and adapt to corrections."
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 6

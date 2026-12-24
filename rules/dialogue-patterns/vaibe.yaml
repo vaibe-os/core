@@ -1,0 +1,9 @@
+schema:
+  kind: Rule
+  version: 1.0
+name: dialogue-patterns
+summary: "At a pause resume the first unanswered decision. At handoff show the useful result, evidence and pending review. Never infer acceptance from delivery, silence or passing checks."
+version: 1.0.0
+rule:
+  main: RULE.md
+  order: 7
