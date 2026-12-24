@@ -25,11 +25,11 @@ Reuse results from the current step until an edit, another actor, a wait or a re
 
 Keep separate calls when the next action depends on interpreting a result, needs different permissions or crosses an instance boundary. Never group actions to bypass approval. For a fixed, authorized sequence such as package installation and validation, stop at the first error and report the failed step.
 
-For a new instance, a request to design a team or a stalled onboarding, use `core-setup`. Check the current root and installed packages first.
+For a new instance, start the interactive wizard in `vaibe-start` if available, otherwise `core-setup`. Ask for the first missing decision before any shell call. Use the startup command reference directly. For team design or stalled onboarding, use `core-setup` and reuse the known root and package inventory.
 
 ## Install a package
 
-From the instance root check `vaibe --version` and `vaibe.yaml`. For an existing dependency keep its declared source and revision. Run `vaibe package install` to restore missing dependencies and refresh tracked branches. To add project management use `vaibe package install project-management`. Other built-in names are `gitlab` and `youtrack`. Use the built-in catalog without web search. Ask for the source of an unknown package.
+From the instance root check `vaibe.yaml`. For an existing dependency keep its declared source and revision. Run `vaibe package install` to restore missing dependencies and refresh tracked branches. To add project management use `vaibe package install project-management`. Other built-in names are `gitlab` and `youtrack`. Use the built-in catalog without web search. Ask for the source of an unknown package.
 
 Both forms of package install build schemas and refresh enabled harnesses. Run `vaibe instance guards --format json` once after success. Do not regenerate again. If no harness is enabled, ask which editor to enable and use `vaibe harness add <name>`. Verify the enabled harness has the new skills. Tell the user what became available and how to start. For project management suggest `/project-create`, then `/project-task-create`. Explain that personal work lives under `projects/` and package updates belong to the CLI.
 

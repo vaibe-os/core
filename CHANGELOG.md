@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Start new instance setup with a guided choice before running any commands. Reuse the global command reference and existing instance inventory.
+
 ## [0.2.0] — 2026-12-24
 
 ### Added
