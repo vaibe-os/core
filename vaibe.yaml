@@ -2,7 +2,7 @@ schema:
   kind: Package
   version: 1.0
 name: core
-version: 0.1.0
+version: 0.2.0
 protocol: 1
 protected_rules: [ontology, manifesto, guards, interactive-patterns]
 package:

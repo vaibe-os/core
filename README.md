@@ -10,7 +10,7 @@ It defines the manifest format, protects shared rules and routes messages to ins
 Install the [CLI](https://github.com/vaibe-os/cli#install-the-cli) and Git. Choose a new folder for your instance.
 
 ```sh
-vaibe instance new --core github.com/vaibe-os/core@v0.1.0 --harness codex my-instance
+vaibe instance new --core github.com/vaibe-os/core@v0.2.0 --harness codex my-instance
 cd my-instance
 git init
 vaibe instance guards
@@ -23,7 +23,7 @@ Add [project management](https://github.com/vaibe-os/project-management) to trac
 
 Every new instance includes [mentorship](rules/mentorship/RULE.md), [interaction techniques](rules/user-methods/RULE.md), [dialogue examples](rules/dialogue-patterns/RULE.md) and [style guidance](rules/style-adaptation/RULE.md). Try giving the agent a broad subject, then a precise instruction. It should help narrow the first and act on the second.
 
-For the team workflow use matching development revisions of CLI, server and packages. Start with `core-setup` to plan access or prepare local repositories. The tagged release predates these commands.
+Use v0.2.0 of the CLI, server and packages for team workflows. Start with `core-setup` to plan access or prepare local repositories.
 
 ## Reference
 

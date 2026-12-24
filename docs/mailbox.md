@@ -1,6 +1,6 @@
 # Team conversations
 
-Use a CLI and team server from the same development revision for these commands. See the [server guide](https://github.com/vaibe-os/cli/blob/main/docs/network.md) for deployment, invitations and recovery. No local mail database, supervisor or background agent is required.
+Use a CLI and team server from the same release (v0.2.0) for these commands. See the [server guide](https://github.com/vaibe-os/cli/blob/main/docs/network.md) for deployment, invitations and recovery. No local mail database, supervisor or background agent is required.
 
 | Goal | Command |
 | --- | --- |
